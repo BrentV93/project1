@@ -44,15 +44,6 @@ a {
 }
 
 /* ------------------------------- Header ------------------------------- */
-@media (max-width: 700px) {
-    .header-website {
-        flex-direction: column;
-    }
-
-    .navigatiebalk ul {
-        flex-direction: column;
-    }
-}
 .header-website {
     display: flex;
     justify-content: space-between;
@@ -106,6 +97,8 @@ a {
 .navigatiebalk li ul {
     display: none;
     position: absolute;
+    z-index: 10;
+    
     margin: 0;
     padding: 0;
     border-radius: 5px;
@@ -115,6 +108,26 @@ a {
 
 .navigatiebalk li:hover ul {
     display: block;
+}
+
+@media (max-width: 700px) {
+    .header-website {
+        flex-direction: column;
+    }
+
+    .navigatiebalk ul {
+        flex-direction: column;
+    }
+
+    .navigatiebalk ul {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .navigatiebalk li ul {
+        position: static;
+        width: 100%;
+    }
 }
 
 /* ------------------------------- Footer ------------------------------- */
