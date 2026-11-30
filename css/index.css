@@ -122,9 +122,11 @@ a {
     background: linear-gradient(to right, var(--donkerblauw), #536b91);
     color: var(--warm-wit);
     text-align: end;
-    margin-top: 100px;
     padding: 1em;
     margin-bottom: 0;
+
+    border-top: 3px solid;
+    border-color: var(--donkerblauw);
 }
 
 
@@ -152,7 +154,7 @@ a {
 .kennismaking-blok {
     width: 90%;
     max-width: 1800px;
-    margin: 0 auto;
+    margin: 0 auto 5%;
     height: auto;
 
     display: flex;
@@ -618,3 +620,38 @@ object-fit: cover;
     width: 100px;
     object-fit: contain;
 }
+
+/* ------------------------------- toekomst Blok  ------------------------------- */
+
+.toekomst-container {
+    background-image: url("/img/gebergte.jpg");
+    background-size: cover;
+    background-position: center;
+
+    min-height: 500px;
+    padding: 50px;
+    margin-top: 3%;
+
+    color: white;
+
+    position: relative;
+}
+
+.toekomst-container > div {
+    max-width: 600px;
+}
+
+.toekomst-container blockquote {
+    background-color: var(--lichtblauw);
+    padding: 1%;
+    border-radius: 20px;
+    text-align: center;
+    
+    position: absolute;
+    right: 50px;
+    bottom: 40px;
+}
+
+
+
+/* ------------------------------- Pagina Hobby's interesses  ------------------------------- */
