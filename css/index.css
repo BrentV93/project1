@@ -1,9 +1,10 @@
 :root {
     --warm-wit: #eee7da;
-    --donkerblauw: #262c43;
+    --donkerblauw: #323D58;
     --beige: #e5dccb;
     --wit: #faf8f1;
     --lichtblauw: #536b91;
+    --superlichtblauw: #5f89c2;
 }
 
 body {
@@ -813,4 +814,205 @@ object-fit: cover;
 .technologie-tekst h2 {
     font-size: 2rem;
     margin-top: 0;
+}
+
+/* ------------------------------- Pagina Contact  ------------------------------- */
+/* ------------------------------- intro ------------------------------- */
+
+.contact-hoogte {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    min-height: 30vh;
+}
+.contact-intro {
+    padding: 2%;
+    width: 40%;
+}
+
+.contact-intro h2 {
+    font-size: 60px;
+}
+
+.contact-contact {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.contact-lijn {
+    display: block;
+    width: 80px;
+    height: 5px;
+    background-color: var(--superlichtblauw);
+}
+
+#contact-kennismaken {
+    color: var(--superlichtblauw);
+}
+
+.contact-bolletjes {
+    width: 40%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.contact-bolletjes img {
+    max-height: 30vh;
+    width: auto;
+}
+
+/* ------------------------------- container ------------------------------- */
+
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 3%;
+    padding: 3%;
+    min-height: 60vh;
+}
+
+/* ------------------------------- blok contactinfo ------------------------------- */
+.contact-info {
+    background: linear-gradient(to right, var(--donkerblauw), var(--lichtblauw));
+    color: var(--warm-wit);
+
+    width: 35%;
+    padding: 3%;
+
+    border-radius: 25px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.contact-info h2 {
+    margin: 0;
+    font-size: 50px;
+}
+
+.contact-info p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.contact-linkedin {
+    display: inline-flex;
+    align-self: flex-start;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: var(--lichtblauw);
+    color: var(--warm-wit);
+
+    padding: 15px 25px;
+    border-radius: 12px;
+    width: 50%;
+
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#logolinkedin {
+    width: 30px;
+    height: auto;
+}
+
+#contactcode {
+    width: 80px;
+    height: auto;
+    padding-left: 2%;
+}
+
+/* ------------------------------- blok formulier ------------------------------- */
+
+.contact-formulier {
+    background-color: var(--warm-wit);
+
+    width: 40%;
+    padding: 3%;
+
+    border-radius: 25px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.contact-versturen {
+    display: flex;
+    align-items: center;
+
+}
+
+.contact-versturen img {
+    background-color: var(--beige);
+    width: 70px;
+    height: 70px;
+
+    border-radius: 20px;
+}
+
+.formulier-tekst {
+    padding-left: 20px;
+}
+
+.formulier-tekst p {
+    margin: 0;
+}
+
+.contact-formulier form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-formulier form div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.contact-formulier input {
+    padding: 12px;
+    border: 1px solid var(--lichtblauw);
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 16px; 
+}
+.contact-formulier textarea {
+    padding: 12px;
+    border: 1px solid var(--lichtblauw);
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+.verplicht {
+    color: red;
+}
+
+.contact-knop {
+    background: linear-gradient(to right, var(--donkerblauw), var(--lichtblauw));
+    color: var(--warm-wit);
+
+    width: 100%;
+    padding: 12px;
+
+    border: none;
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.contact-knop:hover {
+    background: var(--lichtblauw);
+    transform: scale(1.02);
 }

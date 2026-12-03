@@ -1,8 +1,10 @@
 <!DOCTYPE html>
 <html lang="nl">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="description" content="Ontdek het portfolio van Brent Verheyden: mijn projecten, vaardigheden en interesses.">
+    <meta name="description"
+        content="Ontdek het portfolio van Brent Verheyden: mijn projecten, vaardigheden en interesses.">
     <meta name="keywords" content="portfolio, Brent Verheyden, HTML, CSS, webdesign, projecten">
     <meta name="author" content="Brent Verheyden">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,11 +12,13 @@
 
     <title>Portfolio van Brent Verheyden</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com"> 
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
-    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+        rel="stylesheet">
 
-    
+
     <link rel="icon" type="image/png" href="/img/favicon-96x96.png" sizes="96x96">
     <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
     <link rel="manifest" href="/img/site.webmanifest">
@@ -22,6 +26,7 @@
     <link rel="stylesheet" href="/css/index.css">
 
 </head>
+
 <body>
 
     <header class="header-website">
@@ -50,12 +55,112 @@
     </header>
 
     <main>
-        
+
+        <!-- Introductie -->
+        <section class="contact-hoogte">
+            <div class="contact-intro">
+                <p class="contact-contact"><b>CONTACT</b><span class="contact-lijn"></span></p>
+                <h2>Laten we <span id="contact-kennismaken">kennismaken.</span></h2>
+                <p>
+                    <i>
+                        Ben je op zoek naar een gemotiveerde IT-student die
+                        jouw team kan versterken?<br> Of wil je gewoon eens
+                        van gedachten wisselen over IT en nieuwe kansen?
+                    </i>
+                </p>
+            </div>
+
+            <div class="contact-bolletjes">
+                <img src="img/bolletjes.png" alt="bolletjes" title="bolletjes">
+            </div>
+        </section>
+
+
+        <!-- Contact -->
+        <section>
+            <div class="contact-container">
+
+                <!-- Contactinformatie -->
+                <div class="contact-info">
+                    <img id="contactcode" src="/img/code.svg" alt="coding icoon" title="code">
+                    <h2>Neem contact met me op.</h2>
+                    <span class="contact-lijn"></span>
+
+                    <p>
+                        Ik sta open voor stagekansen, (eerste) werkervaring
+                        of een gesprek over een mogelijke samenwerking in de IT.
+                    </p>
+
+                    <p>
+                        Je kan me eenvoudig bereiken via het contactformulier
+                        hiernaast of je kan me volgen op LinkedIn voor een
+                        volledig overzicht van mijn profiel en activiteiten.
+                    </p>
+
+                    <a class="contact-linkedin" href="https://www.linkedin.com/in/brent-verheyden-b7963517b/"
+                        target="blank">
+                        <img id="logolinkedin" src="/img/logolinkedin.png" alt="logo van linkedin"
+                            title="linked in logo"> Bekijk mijn LinkedIn →
+                    </a>
+
+                </div>
+
+
+                <!-- Contactformulier -->
+                <div class="contact-formulier">
+                    <div class="contact-versturen"><img src="/img/verzenden.png" alt="vliegtuigje" title="verzendicoon">
+                        <div class="formulier-tekst">
+                            <h2>Stuur me een bericht</h2>
+                            <p><i>Je bericht komt rechtstreeks bij mij terecht.</i></p>
+                        </div>
+                    </div>
+
+
+                    <form>
+
+                        <!-- Naam -->
+                        <div>
+                            <label for="naam">Naam <span class="verplicht">*</span></label>
+                            <input type="text" id="naam" name="naam" placeholder="Vul je naam in" autocomplete="name"
+                                required>
+                        </div>
+
+                        <!-- E-mailadres -->
+                        <div>
+                            <label for="email">E-mailadres <span class="verplicht">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="Vul je e-mailadres in"
+                                autocomplete="email" required>
+                        </div>
+
+                        <!-- Onderwerp -->
+                        <div>
+                            <label for="onderwerp">Onderwerp <span class="verplicht">*</span></label>
+                            <input type="text" id="onderwerp" name="onderwerp" placeholder="Waarover gaat je bericht?"
+                                required>
+                        </div>
+
+                        <!-- Bericht -->
+                        <div>
+                            <label for="bericht">Bericht <span class="verplicht">*</span></label>
+                            <textarea id="bericht" name="bericht" rows="6"
+                                placeholder="Typ hier je bericht, vraag of voorstel ..." required></textarea>
+                        </div>
+
+                        <!-- Verzenden -->
+                        <button class="contact-knop" type="submit">Verstuur bericht →</button>
+
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
     </main>
 
     <footer class="footer">
-    <p>&copy; Brent Verheyden</p>
+        <p>&copy; Brent Verheyden</p>
     </footer>
 
 </body>
+
 </html>
