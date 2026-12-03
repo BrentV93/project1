@@ -667,7 +667,7 @@ object-fit: cover;
     background-size: cover;
     background-position: center;
 
-    min-height: 500px;
+    min-height: 450px;
     padding: 50px;
     color: var(--warm-wit);
 
@@ -684,16 +684,21 @@ object-fit: cover;
     display: flex;
     justify-content: space-between;
     padding: 80px;
+    min-height: 450px;
 }
 
 .natuur-blok img {
-    max-width: 100%;
+    width: 80%;
     height: auto;
     border-radius: 20px;
 }
 
 .natuur-tekst {
     max-width: 25%;
+}
+
+#natuur-lijntje {
+    max-width: 90%;
 }
 
 /* -------------------------------  sport  ------------------------------- */
