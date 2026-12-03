@@ -59,7 +59,7 @@
         <!-- Introductie -->
         <section class="contact-hoogte">
             <div class="contact-intro">
-                <p class="contact-contact"><b>CONTACT</b><span class="contact-lijn"></span></p>
+                <p class="contact-contact"><b><i>CONTACT</i></b><span class="contact-lijn"></span></p>
                 <h2>Laten we <span id="contact-kennismaken">kennismaken.</span></h2>
                 <p>
                     <i>
@@ -116,20 +116,18 @@
                     </div>
 
 
-                    <form>
+                    <form method="post" action="https://tm-statweb.be/forms.php">
 
                         <!-- Naam -->
                         <div>
                             <label for="naam">Naam <span class="verplicht">*</span></label>
-                            <input type="text" id="naam" name="naam" placeholder="Vul je naam in" autocomplete="name"
-                                required>
+                            <input type="text" id="naam" name="naam" placeholder="Vul je naam in" required>
                         </div>
 
                         <!-- E-mailadres -->
                         <div>
                             <label for="email">E-mailadres <span class="verplicht">*</span></label>
-                            <input type="email" id="email" name="email" placeholder="Vul je e-mailadres in"
-                                autocomplete="email" required>
+                            <input type="email" id="email" name="email" placeholder="Vul je e-mailadres in" required>
                         </div>
 
                         <!-- Onderwerp -->
@@ -147,7 +145,7 @@
                         </div>
 
                         <!-- Verzenden -->
-                        <button class="contact-knop" type="submit">Verstuur bericht →</button>
+                        <input class="contact-knop" type="submit" value="Verstuur bericht →">
 
                     </form>
                 </div>

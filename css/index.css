@@ -878,7 +878,7 @@ object-fit: cover;
     background: linear-gradient(to right, var(--donkerblauw), var(--lichtblauw));
     color: var(--warm-wit);
 
-    width: 35%;
+    width: 30%;
     padding: 3%;
 
     border-radius: 25px;
@@ -909,6 +909,7 @@ object-fit: cover;
     color: var(--warm-wit);
 
     padding: 15px 25px;
+    margin-top: 10%;
     border-radius: 12px;
     width: 50%;
 
