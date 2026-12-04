@@ -476,9 +476,11 @@ a {
 /* ------------------------------- ervaring pagina ------------------------------- */
 .ervaring-main {
     width: 100%;
-    min-height: 70vh;
+    min-height: 85vh;
     margin: 0;
+}
 
+.ervaring-achtergrond {
     background-image: url("/img/ervaring-achtergrond.svg");
     background-size: cover;
     background-position: center;
