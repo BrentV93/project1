@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMid slice">
+ <defs>
+  <linearGradient id="base" x2="1" y2="1"><stop stop-color="#f1e9db"/><stop offset="1" stop-color="#e8e0ce"/></linearGradient>
+  <radialGradient id="soft" cx="80%" cy="30%" r="70%"><stop stop-color="#b5cbe0" stop-opacity=".35"/><stop offset="1" stop-color="#b5cbe0" stop-opacity="0"/></radialGradient>
+  <linearGradient id="wave" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#aac7dd" stop-opacity=".5"/><stop offset="1" stop-color="#648eb9" stop-opacity=".12"/></linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8edbff" stop-opacity=".15"/><stop offset=".5" stop-color="#e7faff"/><stop offset="1" stop-color="#55c9ff" stop-opacity=".65"/></linearGradient>
+  <pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse" patternTransform="rotate(-10)"><circle cx="3" cy="3" r="1.25" fill="#ffffff" opacity=".8"/></pattern>
+  <clipPath id="dotsArea"><path d="M400 700 C700 610 900 390 1200 450 S1550 410 1700 250 L1700 800 L400 800Z"/></clipPath>
+ </defs>
+ <rect width="1600" height="700" fill="url(#base)"/>
+ <rect width="1600" height="700" fill="url(#soft)"/>
+ <!-- top-right flowing translucent ribbons -->
+ <path d="M1220 -70 H1680 V140 C1510 280 1370 290 1220 390 C1080 470 1010 525 930 565 C1050 340 1170 160 1220 -70Z" fill="url(#wave)" opacity=".55"/>
+ <path d="M1410 -60 H1680 V75 C1510 220 1400 230 1240 335 C1120 420 1070 445 1010 475 C1190 260 1320 90 1410 -60Z" fill="#9cbdd9" opacity=".20"/>
+ <path d="M1080 520 C1230 350 1400 300 1600 105" fill="none" stroke="url(#line)" stroke-width="2"/>
+ <!-- lower left sweeping waves -->
+ <path d="M-100 400 C140 370 280 610 540 650 C790 690 980 580 1200 620 L1600 700 H-100Z" fill="#92b9d8" opacity=".24"/>
+ <path d="M-100 510 C140 440 250 650 510 680 C780 730 960 630 1200 680 L1600 740 H-100Z" fill="#77a7ce" opacity=".22"/>
+ <path d="M-100 390 C120 365 250 545 480 605 C760 680 1000 560 1200 610" fill="none" stroke="url(#line)" stroke-width="2"/>
+ <!-- dotted flowing mesh -->
+ <g clip-path="url(#dotsArea)" opacity=".55"><rect x="390" y="200" width="1300" height="550" fill="url(#dots)"/></g>
+ <path d="M420 690 C740 630 850 470 1120 490 S1470 390 1640 330" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.5"/>
+</svg>

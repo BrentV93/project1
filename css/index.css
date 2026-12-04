@@ -362,27 +362,36 @@ a {
 .cv-profiel {
     display: flex;
     align-items: center;
-    gap: 40px;
+    gap: 30px;
 }
 
 .cv-profiel h2 {
-    border-right: 1px solid;
-    border-color: var(--donkerblauw);
-    padding-right: 150px;
+    flex: 0 0 220px;
+    border-right: 1px solid var(--donkerblauw);
+    padding-right: 20px;
+}
+
+.cv-profiel p {
+    flex: 1;
 }
 
 /* ------------------------------- container met 4 onderdelen ------------------------------- */
 .cv-container {
     display: flex;
-    justify-content: space-between;
     gap: 30px;
 }
 
 .cv-kolom {
     display: flex;
-    width: 50%;
+    flex: 1;
+    min-width: 0;
     flex-direction: column;
     justify-content: space-between;
+}
+
+/* -- Deze heb ik moeten opzoeken, ik kreeg het anders niet gefixt -- */
+.cv-kolom>.cv-blok:last-child {
+    flex-grow: 1;
 }
 
 /* ------------------------------- Opleiding & Werkervaring ------------------------------- */
@@ -396,7 +405,7 @@ a {
 
 .cv-opleiding {
     display: flex;
-    gap: 50px;
+    gap: 20px;
     padding: 10px;
 }
 
@@ -405,7 +414,7 @@ a {
 }
 
 .cv-datum {
-    width: 150px;
+    flex: 0 0 120px;
     margin: 0;
 }
 
@@ -466,6 +475,17 @@ a {
 
 /* ------------------------------- ervaring pagina ------------------------------- */
 .ervaring-main {
+    width: 100%;
+    min-height: 70vh;
+    margin: 0;
+
+    background-image: url("/img/ervaring-achtergrond.svg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.ervaring-main section {
     width: 90%;
     margin: 0 auto;
 }
@@ -480,12 +500,20 @@ a {
     text-align: left;
 }
 
-.ervaring-main h2 {
-    margin-bottom: 0;
+.ervaring-titel h2::after {
+    content: "";
+    display: block;
+
+    width: 60px;
+    height: 4px;
+
+    margin-top: 15px;
+
+    background-color: var(--superlichtblauw);
 }
 
-#ervaring-spatie {
-    padding: 340px;
+.ervaring-main h2 {
+    margin-bottom: 0;
 }
 
 /* ------------------------------- subpagina werkervaring ------------------------------- */
