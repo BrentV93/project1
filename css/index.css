@@ -18,7 +18,7 @@ body {
     flex-direction: column;
 }
 
-main{
+main {
     flex: 1;
 }
 
@@ -99,7 +99,7 @@ a {
     display: none;
     position: absolute;
     z-index: 10;
-    
+
     margin: 0;
     padding: 0;
     border-radius: 5px;
@@ -133,16 +133,116 @@ a {
 
 /* ------------------------------- Footer ------------------------------- */
 .footer {
-    background: linear-gradient(to right, var(--donkerblauw), #536b91);
+    background: linear-gradient(to right, var(--donkerblauw), var(--lichtblauw));
     color: var(--warm-wit);
-    text-align: end;
-    padding: 1em;
-    margin-bottom: 0;
-
-    border-top: 3px solid;
-    border-color: var(--donkerblauw);
+    padding: 0px 3% 30px;
 }
 
+/* ------------------------------- Footer Container ------------------------------- */
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding-bottom: 20px;
+}
+
+/* ------------------------------- Footer Logo ------------------------------- */
+
+.footer-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+}
+
+.footer-logo img {
+    width: 350px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* ------------------------------- Footer Navigatie ------------------------------- */
+
+.footer-navigatie {
+    flex: 1;
+    border-left: 1px solid var(--superlichtblauw);
+    padding-left: 60px;
+}
+
+.footer-navigatie h2 {
+    font-size: 22px;
+    margin: 0 0 15px;
+}
+
+.footer-navigatie h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--superlichtblauw);
+    margin-top: 10px;
+}
+
+/* ------------------------------- Footer hyperlinks ------------------------------- */
+
+.footer-links {
+    display: flex;
+    justify-content: flex-start;
+    gap: 60px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: var(--warm-wit);
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.footer-links a::before {
+    content: "❯";
+    color: var(--superlichtblauw);
+    margin-right: 15px;
+}
+
+.footer-links a:hover {
+    color: var(--superlichtblauw);
+}
+
+/* ------------------------------- Footer Onderkant ------------------------------- */
+
+.footer-onderkant {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--superlichtblauw);
+    padding-top: 15px;
+}
+
+.footer-onderkant p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.footer-naar-boven {
+    color: var(--warm-wit);
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.footer-naar-boven:hover {
+    color: var(--superlichtblauw);
+}
 
 /* ------------------------------- index pagina ------------------------------- */
 /* ------------------------------- intro tekst ------------------------------- */
@@ -284,15 +384,17 @@ a {
     flex-direction: column;
     justify-content: space-between;
 }
+
 /* ------------------------------- Opleiding & Werkervaring ------------------------------- */
 .cv-box {
     width: 100%;
 }
+
 .cv-box p {
     margin: 0;
 }
 
- .cv-opleiding {
+.cv-opleiding {
     display: flex;
     gap: 50px;
     padding: 10px;
@@ -309,7 +411,7 @@ a {
 
 .cv-opleiding h3 {
     margin: 0;
-} 
+}
 
 /* ------------------------------- Vaardigheden ------------------------------- */
 .vaardigheden-container {
@@ -374,7 +476,7 @@ a {
     margin: 0;
     padding-left: 70px;
     padding-top: 60px;
-    
+
     text-align: left;
 }
 
@@ -437,7 +539,7 @@ a {
 }
 
 .intro-titel p {
-    margin:0;
+    margin: 0;
 }
 
 #intro-streep {
@@ -454,13 +556,13 @@ a {
 }
 
 .intro-afbeelding {
-width: 60%;
+    width: 60%;
 }
 
 .intro-afbeelding img {
-width: 100%;
-height: 100%;
-object-fit: cover;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 /* ------------------------------- Parcours  ------------------------------- */
@@ -472,7 +574,8 @@ object-fit: cover;
 }
 
 .parcours {
-    height: 15%;
+    min-height: 15%;
+    max-width: 100%;
 }
 
 .parcours h2 {
@@ -544,17 +647,21 @@ object-fit: cover;
 
 .interesse-tekst p {
     padding-left: 24px;
-    max-width: 90%;    
+    max-width: 90%;
 }
 
 #interesse-hr {
-    margin: 1%;
+    max-width: 90%;
+    margin-top: 1%;
+    margin-bottom: 1%;
+    color: var(--lichtblauw);
 }
 
 /* ------------------------------- Status Blok  ------------------------------- */
 
 .status-blok {
     display: flex;
+    max-width: 100%;
     justify-content: space-between;
     column-gap: 30px;
 }
@@ -563,8 +670,7 @@ object-fit: cover;
     flex: 45;
     padding-left: 2%;
 
-    border-right: solid 1px;
-    border-color: gray;
+    border-right: solid 1px var(--lichtblauw);
 }
 
 #status-datum {
@@ -603,7 +709,7 @@ object-fit: cover;
     justify-content: center;
 }
 
-.status-vakken > div {
+.status-vakken>div {
     flex: 1;
     padding: 25px 15px;
     text-align: center;
@@ -643,7 +749,7 @@ object-fit: cover;
     position: relative;
 }
 
-.toekomst-container > div {
+.toekomst-container>div {
     max-width: 600px;
 }
 
@@ -652,7 +758,7 @@ object-fit: cover;
     padding: 1%;
     border-radius: 20px;
     text-align: center;
-    
+
     position: absolute;
     right: 50px;
     bottom: 40px;
@@ -699,13 +805,14 @@ object-fit: cover;
 
 #natuur-lijntje {
     max-width: 90%;
+    color: var(--lichtblauw);
 }
 
 /* -------------------------------  sport  ------------------------------- */
 .sport-blok {
     display: flex;
     align-items: center;
-    
+
 
     padding: 60px 5%;
     gap: 10%;
@@ -723,7 +830,7 @@ object-fit: cover;
 
 .sport-tekst {
     flex: 5;
-    border-left: 2px solid gray;
+    border-left: 2px solid var(--lichtblauw);
     padding-left: 10%;
 }
 
@@ -823,6 +930,7 @@ object-fit: cover;
     align-items: flex-start;
     min-height: 30vh;
 }
+
 .contact-intro {
     padding: 2%;
     width: 40%;
@@ -980,8 +1088,9 @@ object-fit: cover;
     border: 1px solid var(--lichtblauw);
     border-radius: 10px;
     font-family: inherit;
-    font-size: 16px; 
+    font-size: 16px;
 }
+
 .contact-formulier textarea {
     padding: 12px;
     border: 1px solid var(--lichtblauw);
